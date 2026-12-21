@@ -55,7 +55,7 @@ $ # Or derive the endpoint from the universe domain (cloudkms.<domain>:443)
 $ export SOPS_GCP_KMS_UNIVERSE_DOMAIN=example.com
 ```
 
-> 📝 **Note**
+> [!NOTE] 📝
 >
 > `SOPS_GCP_KMS_ENDPOINT` takes precedence over `SOPS_GCP_KMS_UNIVERSE_DOMAIN` if both are set.
 

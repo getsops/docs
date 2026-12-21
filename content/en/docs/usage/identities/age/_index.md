@@ -56,7 +56,7 @@ When decrypting a file, SOPS will attempt to source the SSH private key as follo
 * From the path specified in environment variable **SOPS_AGE_SSH_PRIVATE_KEY_FILE**.
 * From the output of the command specified in environment variable **SOPS_AGE_SSH_PRIVATE_KEY_CMD**.
 
-  > 📝 **Note**
+  > [!NOTE] 📝
   >
   > The output of this command must provide a key that is not password protected.
 

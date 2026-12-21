@@ -70,7 +70,7 @@ stores:
         indent: 2
 ```
 
-> 📝 **Note**
+> [!NOTE] 📝
 >
 > The YAML emitter used by sops only supports values between 2 and 9. If
 > you specify 1, or 10 and larger, the indent will be 2.

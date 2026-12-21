@@ -81,7 +81,7 @@ $ az keyvault key show --name sops-key --vault-name $keyvault_name --query key.k
 https://sops.vault.azure.net/keys/sops-key/some-string
 ```
 
-> 📝 **Note**
+> [!NOTE] 📝
 >
 > The `get` key permission is required when the key version is ommited (for example if the URL ends with a trailing slash).
 > In that case SOPS calls the Azure Key Vault API to resolve the latest key version, which requires the `get` permission.

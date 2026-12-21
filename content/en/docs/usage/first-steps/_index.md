@@ -53,7 +53,7 @@ comma separated, in the **SOPS_PGP_FP** env variable.
 $ export SOPS_PGP_FP="85D77543B3D624B63CEA9E6DBC17301B491B3F21,E60892BB9BD89A69F759A1A0A3D652173B763E8F"
 ```
 
-> 📝 **Note**
+> [!NOTE] 📝
 >
 > You can use both PGP and KMS simultaneously.
 
