@@ -205,7 +205,7 @@ the hood!
 
 ## Encrypting only parts of a file
 
-> 📝 **Note**
+> [!NOTE] 📝
 >
 > This only works on YAML, JSON, ENV, and INI files, not on BINARY files.
 
@@ -267,7 +267,7 @@ that matches the supplied regular expression.
 
 You can also specify these options in the `.sops.yaml` config file.
 
-> 📝 **Note**
+> [!NOTE] 📝
 >
 > These six options `--unencrypted-suffix`, `--encrypted-suffix`,
 > `--encrypted-regex`, `--unencrypted-regex`, `--encrypted-comment-regex`,
