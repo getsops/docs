@@ -27,16 +27,16 @@ permalinks:
   blog: "/:section/:year/:month/:day/:slug/"
 
 # Image processing configuration.
+# https://www.hugodoc.com/configuration/imaging/
 imaging:
-  resampleFilter: "CatmullRom"
-  quality: 75
-  anchor: "smart"
+  resampleFilter: "lanczos"
+  anchor: "Smart"
 
 # Language configuration
 
 languages:
   en:
-    languageName: "English"
+    label: "English"
     # Weight used for sorting.
     weight: 1
 
@@ -199,5 +199,5 @@ module:
     extended: true
     min: "0.161.1"
   imports:
-    path: "github.com/google/docsy"
-    disable: false
+    - path: "github.com/google/docsy"
+      disable: false
