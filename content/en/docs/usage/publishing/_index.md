@@ -10,6 +10,13 @@ description: Publishing encrypted SOPS files.
 (this lives in the SOPS config file). Additionally, support
 re-encryption rules that work just like the creation rules.
 
+> [!WARNING] ⚠️ Ensure that the publish configuration is authenticated
+>
+> The `.sops.yaml` configuration file is not protected by SOPS.
+> If someone has write access to your `.sops.yaml` file and modifies
+> it to publish files to another place (for example, one they control),
+> SOPS will not notice or warn you.
+
 This command requires a `.sops.yaml` configuration file. Below is an
 example:
 
@@ -58,6 +65,11 @@ SOPS uses the official Vault API provided by Hashicorp, which makes use
 of [environment
 variables](https://www.vaultproject.io/docs/commands/#environment-variables)
 for configuring the client.
+
+> [!NOTE] 📝
+>
+> Note that publishing does not make use of the `SOPS_HC_VAULT_ALLOWLIST`
+> environment variable.
 
 `vault_kv_mount_name` is used if your Vault KV is mounted somewhere
 other than `secret/`. `vault_kv_version` supports `1` and `2`, with `2`
