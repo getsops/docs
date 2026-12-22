@@ -6,9 +6,9 @@ description: First steps with SOPS.
 
 ## First steps
 
-For a quick presentation of SOPS, check out this Youtube tutorial:
+For a quick presentation of SOPS, check out this YouTube tutorial:
 
-[![image](https://img.youtube.com/vi/V2PRhxphH2w/0.jpg)](https://www.youtube.com/watch?v=V2PRhxphH2w)
+[![SOPS YouTube tutorial](https://img.youtube.com/vi/V2PRhxphH2w/0.jpg)](https://www.youtube.com/watch?v=V2PRhxphH2w)
 
 If you\'re using AWS KMS, create one or multiple master keys in the IAM
 console and export them, comma separated, in the **SOPS_KMS_ARN** env
