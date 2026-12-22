@@ -12,7 +12,7 @@ INI and BINARY formats and encrypts with AWS KMS, GCP KMS, Azure Key
 Vault, HuaweiCloud KMS, age, and PGP.
 ([demo](https://www.youtube.com/watch?v=YTEVyLXFiq0))
 
-![image](https://i.imgur.com/X0TM5NI.gif)
+![image](/images/sops-intro.gif)
 
 ------------------------------------------------------------------------
 
