@@ -14,6 +14,9 @@ enableRobotsTXT: true
 # Will give values to .Lastmod etc.
 enableGitInfo: true
 
+theme: '@docsy/theme'
+themesDir: node_modules
+
 # Comment out to enable taxonomies in Docsy
 # disableKinds: ["taxonomy", "taxonomyTerm"]
 
@@ -189,15 +192,3 @@ security:
     getenv:
       - PULL_REQUEST
       - BRANCH
-
-# hugo module configuration
-
-module:
-  # Uncomment the next line to build and serve using local docsy clone declared in the named Hugo workspace:
-  # workspace: "docsy.work"
-  hugoVersion:
-    extended: true
-    min: "0.161.1"
-  imports:
-    - path: "github.com/google/docsy"
-      disable: false
