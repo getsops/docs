@@ -16,7 +16,7 @@ Vault, HuaweiCloud KMS, age, and PGP.
 
 ------------------------------------------------------------------------
 
-[![image](https://pkg.go.dev/badge/github.com/getsops/sops/v3.svg)](https://pkg.go.dev/github.com/getsops/sops/v3)
+[![image](/images/go-badge.svg)](https://pkg.go.dev/github.com/getsops/sops/v3)
 
 ## More information on...
 
