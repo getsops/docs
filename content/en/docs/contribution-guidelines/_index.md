@@ -60,16 +60,18 @@ If you've just spotted something you'd like to change while using the docs, Docs
 
 If you want to run your own local Hugo server to preview your changes as you work:
 
-1. Follow the instructions in [Getting started](/docs/getting-started) to install Hugo and any other tools you need. You'll need at least **Hugo version 0.45** (we recommend using the most recent available version), and it must be the **extended** version, which supports SCSS.
+1. Make sure you have a modern Go and Node.js installed.
 1. Fork the [getsops/docs repo](https://github.com/getsops/docs) repo into your own project, then create a local copy using `git clone`.
 
     ```
     git clone --depth 1 https://github.com/getsops/docs.git
     ```
 
-1. Run `hugo server` in the site root directory. By default your site will be available at http://localhost:1313/. Now that you're serving your site locally, Hugo will watch for changes to the content and automatically refresh your site.
-1. Continue with the usual GitHub workflow to edit files, commit them, push the
-  changes up to your fork, and create a pull request.
+1. Run `npm ci` in the site root directory to install the packages, including Hugo and Docsy.
+1. Run `npm run serve` in the site root directory. By default your site will be available at http://localhost:1313/.
+   Now that you're serving your site locally, Hugo will watch for changes to the content and automatically refresh your site.
+1. Continue with the usual GitHub workflow to edit files, commit them,
+   push the changes up to your fork, and create a pull request.
 
 ### Creating an issue
 
