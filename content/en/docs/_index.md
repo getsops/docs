@@ -12,11 +12,11 @@ INI and BINARY formats and encrypts with AWS KMS, GCP KMS, Azure Key
 Vault, HuaweiCloud KMS, age, and PGP.
 ([demo](https://www.youtube.com/watch?v=YTEVyLXFiq0))
 
-![image](https://i.imgur.com/X0TM5NI.gif)
+![SOPS introduction animation](/images/sops-intro.gif)
 
 ------------------------------------------------------------------------
 
-[![image](https://pkg.go.dev/badge/github.com/getsops/sops/v3.svg)](https://pkg.go.dev/github.com/getsops/sops/v3)
+[![Go reference badge](/images/go-badge.svg)](https://pkg.go.dev/github.com/getsops/sops/v3)
 
 ## More information on...
 
