@@ -10,3 +10,6 @@ GO_VERSION = "1.27.5"
 
 [context.production]
 command = "npm run build:production"
+
+[context.production.environment]
+HUGO_BASEURL = "https://getsops.io/"
