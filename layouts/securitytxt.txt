@@ -1,0 +1,13 @@
+{{- with site.Params.securitytxt -}}
+{{- range $i, $c := .contact }}
+{{- if $i }}{{ "\n" }}{{ end }}Contact: {{ $c }}
+{{- end }}
+Expires: {{ (now.AddDate 1 0 0).UTC.Format "2006-01-02T15:04:05Z" }}
+{{- with .preferredLanguages }}
+Preferred-Languages: {{ delimit . ", " }}
+{{- end }}
+Canonical: {{ ($.OutputFormats.Get "securitytxt").Permalink }}
+{{- with .policy }}
+Policy: {{ . }}
+{{- end }}
+{{ end -}}

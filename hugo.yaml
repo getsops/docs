@@ -73,10 +73,28 @@ pygmentsStyle: doom-one2
 # Comment out if you don't want the "print entire section" link enabled.
 outputs:
   section: ["HTML", "print", "RSS"]
+  home:
+    - html
+    - securitytxt
+
+outputFormats:
+  securitytxt:
+    mediaType: text/plain
+    baseName: security
+    path: .well-known
+    isPlainText: true
+    notAlternative: true
+    root: true  # one file at /.well-known/security.txt, also on multilingual sites
 
 # Everything below this are Site Params
 
 params:
+  securitytxt:
+    contact:
+      - https://github.com/getsops/sops/security/advisories/new
+    preferredLanguages:
+      - en
+
   taxonomy:
     # set taxonomyCloud to [] to hide taxonomy clouds
     taxonomyCloud: ["tags", "categories"]
