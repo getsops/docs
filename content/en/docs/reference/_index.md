@@ -171,6 +171,13 @@ The file must be named `.sops.yaml` (not `.sops.yml`!),
 and SOPS will look for it in the current working directory and its parents,
 using the first `.sops.yaml` file found.
 
+> [!WARNING] ⚠️ Ensure that the creation rules configuration is protected
+>
+> The `.sops.yaml` configuration file is not protected by SOPS.
+> If someone has write access to your `.sops.yaml` file and modifies
+> it to also give access to another key (for example, one they control),
+> this action will not be detected by SOPS.
+
 A specific file can be set as the config file by passing the `--config` global option
 or setting the `SOPS_CONFIG` environment variable.
 
