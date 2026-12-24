@@ -17,12 +17,12 @@ which keys are used for which filename.
 > The file needs to be named `.sops.yaml`. Other names (i.e. `.sops.yml`) won't be automatically
 > discovered by sops. You'll need to pass the `--config .sops.yml` option for it to be picked up.
 
-> [!WARNING] ⚠️ Ensure that the creation rules configuration is authenticated
+> [!WARNING] ⚠️ Ensure that the creation rules configuration is protected
 >
 > The `.sops.yaml` configuration file is not protected by SOPS.
 > If someone has write access to your `.sops.yaml` file and modifies
 > it to also give access to another key (for example, one they control),
-> SOPS will not notice or warn you.
+> this action will not be detected by SOPS.
 
 Let\'s take an example:
 

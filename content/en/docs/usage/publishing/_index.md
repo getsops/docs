@@ -10,12 +10,12 @@ description: Publishing encrypted SOPS files.
 (this lives in the SOPS config file). Additionally, support
 re-encryption rules that work just like the creation rules.
 
-> [!WARNING] ⚠️ Ensure that the publish configuration is authenticated
+> [!WARNING] ⚠️ Ensure that the publish configuration is protected
 >
 > The `.sops.yaml` configuration file is not protected by SOPS.
 > If someone has write access to your `.sops.yaml` file and modifies
 > it to publish files to another place (for example, one they control),
-> SOPS will not notice or warn you.
+> this action will not be detected by SOPS.
 
 This command requires a `.sops.yaml` configuration file. Below is an
 example:
