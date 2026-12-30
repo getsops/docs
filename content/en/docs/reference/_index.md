@@ -567,6 +567,7 @@ that no value has been added or removed fraudulently. This hash does not use
 a key, so it is not a MAC by itself. It is stored encrypted with AES_GCM and
 the data key under tree -\> `sops` -\> `mac`. AES_GCM authenticates the hash,
 so a valid `mac` entry cannot be forged without the data key.
+
 Which values are hashed can be modified using the `--mac-only-encrypted` flag or
 `.sops.yaml` config file which makes SOPS compute the hash only over values
 it encrypted and not all values.
