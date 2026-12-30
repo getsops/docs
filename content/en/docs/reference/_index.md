@@ -25,13 +25,14 @@ $ sops decrypt myfile.json
 ```
 
 If you want to change the extension of the file once encrypted, you need
-to provide `sops` with the `--input-type` flag upon decryption. For
-example:
+to provide `sops` with both the `--input-type` and `--output-type` flags
+upon decryption. If one of them is missing, SOPS uses the file extension
+to decide on that type. For example:
 
 ``` console
 $ sops encrypt myfile.json > myfile.json.enc
 
-$ sops decrypt --input-type json myfile.json.enc
+$ sops decrypt --input-type json --output-type json myfile.json.enc
 ```
 
 When operating on stdin, use the `--input-type` and `--output-type`
