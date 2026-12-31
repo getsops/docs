@@ -171,6 +171,34 @@ numbering them.
 $ sops unset ~/git/svc/sops/example.yaml '["an_array"][1]'
 ```
 
+## Replace the contents of an encrypted file
+
+The `replace` command replaces the contents of an encrypted file with the
+contents of an unencrypted file of the same format:
+
+``` console
+$ sops replace ~/git/svc/sops/example.yaml /tmp/new-example.yaml
+```
+
+The data key, the master keys, and the encryption rules like `encrypted_regex`
+stay the same. Unchanged values keep their ciphertext in most cases, so the diff
+of the encrypted file mainly shows the changed values, `lastmodified`, and `mac`.
+
+You can also provide the new contents from stdin, so that they are not written to
+disk unencrypted:
+
+``` console
+$ contents="$(sops decrypt ~/git/svc/sops/example.yaml | sed 's/old/new/')" &&
+  printf '%s\n' "$contents" | sops replace --stdin ~/git/svc/sops/example.yaml
+```
+
+SOPS rejects empty contents, but it cannot detect incomplete ones. The example
+collects the new contents in a variable first, so that nothing is written if the
+last command that produces them fails.
+
+With `--idempotent`, SOPS does not write the file if the contents have not
+changed.
+
 ## Showing diffs in cleartext in git
 
 You most likely want to store encrypted files in a version controlled
